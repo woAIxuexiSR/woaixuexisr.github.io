@@ -5,8 +5,9 @@
   Layout: section title on the LEFT linking to the Home_Page /notes/
   (Requirement 12.2); a global Search_Box in the CENTER whose form submits the
   query to the search results page /notes/search/ so it works from every page
-  (Requirements 12.3, 14.1); and a GitHub link on the RIGHT to the project
-  repository (Requirement 12.4). Class names live under the `notes-` namespace
+  (Requirements 12.3, 14.1); and, on the RIGHT, a link back to the main blog
+  home page `/` followed by a GitHub link to the project repository
+  (Requirement 12.4). Class names live under the `notes-` namespace
   so notes.css can target them without colliding with chirpy styles.
 {%- endcomment -%}
 <header class="notes-topbar" role="banner">
@@ -51,9 +52,10 @@
     </div>
   </div>
 
+  <a class="notes-topbar__home" href="/" title="Back to the main blog"><span aria-hidden="true">←</span> Blog</a>
   <a
     class="notes-topbar__github"
-    href="https://github.com/woAIxuexiSR"
+    href="https://github.com/woAIxuexiSR/woaixuexisr.github.io/tree/main/_notes"
     rel="noopener"
     aria-label="Project GitHub repository"
   >

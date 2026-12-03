@@ -218,6 +218,7 @@ pre code {
   border-color: var(--notes-accent-hover);
 }
 
+.notes-topbar__home,
 .notes-topbar__github {
   flex: 0 0 auto;
   display: inline-flex;
@@ -306,6 +307,7 @@ pre code {
   font-weight: 600;
 }
 
+.notes-topbar__home:hover,
 .notes-topbar__github:hover {
   color: var(--notes-accent);
   text-decoration: none;

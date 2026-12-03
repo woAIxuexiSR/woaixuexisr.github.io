@@ -1,0 +1,48 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* Paper Notes sidebar tab (_tabs/notes.md): separator above it. Selected by its href. */
+:root {
+  --paper-notes-divider: rgb(0 0 0 / 10%);
+}
+
+@mixin paper-notes-dark {
+  --paper-notes-divider: rgb(255 255 255 / 12%);
+}
+
+:root[data-bs-theme='dark'] {
+  @include paper-notes-dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-bs-theme]) {
+    @include paper-notes-dark;
+  }
+}
+
+#sidebar ul li.nav-item a.nav-link[href="{{ '/notes/' | relative_url }}"] {
+  position: relative;
+  margin-top: 1rem;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -0.625rem;
+    left: 0;
+    right: 0;
+    border-top: 1px solid var(--paper-notes-divider);
+  }
+}
