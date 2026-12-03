@@ -42,7 +42,7 @@ links:
 
 ```mermaid
 flowchart LR
-    I[输入 RGB 图像] -->|编码 E(I)| RX[RGB→X 扩散 UNet]
+    I[输入 RGB 图像] -->|"编码 E(I)"| RX[RGB→X 扩散 UNet]
     RX --> X[本征通道 X: 法线/反照率/粗糙度/金属度/辐照度]
     X -->|编码并拼接| XR[X→RGB 扩散 UNet]
     P[文本提示] --> XR

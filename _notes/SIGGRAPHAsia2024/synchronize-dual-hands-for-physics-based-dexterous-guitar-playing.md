@@ -43,7 +43,7 @@ flowchart TB
     subgraph 阶段二[阶段二：集中式策略同步]
         LOCK[锁定两个预训练单手策略参数]
         SYNC[同步器 Sθ：读取双方观测<br/>输出潜向量偏移 Δz]
-        JOINT[联合策略 π aL,aR | oL,oR]
+        JOINT["联合策略 π aL,aR | oL,oR"]
     end
     L --> LOCK
     R --> LOCK

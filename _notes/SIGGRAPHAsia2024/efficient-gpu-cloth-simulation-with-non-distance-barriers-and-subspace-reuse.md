@@ -60,12 +60,12 @@ $$\left(\frac{M}{h^2} + \sum_i w_i S_i^\top A_i^\top A_i S_i\right) x = \frac{M}
 
 ```mermaid
 flowchart TD
-    A[预计算: 静止姿态全局矩阵 H 的特征分解<br/>大子空间 U(r̄维) / 复用子空间 V(r=30维)] --> B[Warm start: 在 U 子空间求解 I+Ψ, 3~5 次 LG 迭代]
+    A["预计算: 静止姿态全局矩阵 H 的特征分解<br/>大子空间 U(r̄维) / 复用子空间 V(r=30维)"] --> B[Warm start: 在 U 子空间求解 I+Ψ, 3~5 次 LG 迭代]
     B --> C[Full CCD 建立初始碰撞约束 B]
     C --> D[外循环]
     D --> E[内循环: 局部投影 Ψ 与 B]
     E --> F[全局步: V 子空间复用求解 + Chebyshev A-Jacobi]
-    F --> G[Partial CCD 更新 NDB 权重 w_i = k·K^{a_i}]
+    F --> G["Partial CCD 更新 NDB 权重 w_i = k·K^{a_i}"]
     G --> E
     E --> H[Full CCD + line search filtering 保证无穿透]
     H --> D

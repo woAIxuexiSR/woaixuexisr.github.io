@@ -52,7 +52,7 @@ links:
 ```mermaid
 flowchart TD
     A[噪声参数集 + 类别标签] --> B[MLP 投影到共享特征空间 f]
-    B --> C[平铺成特征网格 F: |f|×H×W]
+    B --> C["平铺成特征网格 F: |f|×H×W"]
     C --> D[SPADE 模块调制 U-Net 的 GroupNorm]
     E[初始高斯噪声 / 随机种子] --> F[U-Net 噪声预测器]
     D --> F

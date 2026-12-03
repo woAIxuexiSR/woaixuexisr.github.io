@@ -178,7 +178,11 @@ layout: notes_base
 {%- endcomment -%}
 <script>
   window.MathJax = {
+    // `mathtools` (\coloneqq, \eqqcolon, \Coloneqq, ...) is not in the default
+    // tex-mml-chtml bundle; load it so those commands render.
+    loader: { load: ['[tex]/mathtools'] },
     tex: {
+      packages: { '[+]': ['mathtools'] },
       inlineMath: [['$', '$'], ['\\(', '\\)']],
       displayMath: [['$$', '$$'], ['\\[', '\\]']],
       // `\bm` (bold math, from the LaTeX `bm` package) is not built into

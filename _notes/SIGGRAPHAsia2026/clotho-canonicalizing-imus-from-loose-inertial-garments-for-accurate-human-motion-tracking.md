@@ -1,0 +1,35 @@
+---
+title: "CLOTHO: Canonicalizing IMUs from Loose Inertial Garments for Accurate Human Motion Tracking"
+authors:
+  - "Xiaoxia Gao"
+  - "Ruonan Zheng"
+  - "Qinze Zhou"
+  - "Yu Yan"
+  - "Zixuan Zeng"
+  - "Shifan Jiang"
+  - "Chengxu Zuo"
+  - "Yuan Yao"
+  - "Zhiyang Dou"
+  - "Anjun Chen"
+  - "Yipeng Qin"
+  - "Shihui Guo"
+  - "Jiawei Fang"
+category: "Reconstruction"
+track: "Journal"
+source: "ACM"
+institution:
+  - "Xiamen University"
+  - "MIT"
+  - "Cardiff University"
+  - "CMU"
+tags:
+  - "Motion Capture"
+  - "IMU"
+  - "Inertial Sensing"
+  - "Wearable Sensing"
+  - "Human Pose Estimation"
+links:
+  paper: "https://doi.org/10.1145/3842534"
+  project: "https://clotho-mocap.github.io/"
+  code: "https://github.com/xiaoxiagao29/Clotho-mocap"
+---
